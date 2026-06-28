@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kishor Kumar Vanka — Software Engineer II</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════ NAV ═══════════════════════════════ -->
+  <header class="nav" id="top">
+    <div class="nav-inner">
+      <a href="#top" class="nav-logo">KV<span class="logo-dot">.</span></a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+        </ul>
+      </nav>
+      <a href="mailto:kishorkumarvanka1@gmail.com" class="nav-cta">Hire Me</a>
+      <button class="nav-burger" aria-label="Toggle menu" onclick="this.classList.toggle('open');document.getElementById('mobile-menu').classList.toggle('open')">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#about" onclick="document.getElementById('mobile-menu').classList.remove('open')">About</a>
+      <a href="#experience" onclick="document.getElementById('mobile-menu').classList.remove('open')">Experience</a>
+      <a href="#skills" onclick="document.getElementById('mobile-menu').classList.remove('open')">Skills</a>
+      <a href="#education" onclick="document.getElementById('mobile-menu').classList.remove('open')">Education</a>
+      <a href="#certifications" onclick="document.getElementById('mobile-menu').classList.remove('open')">Certifications</a>
+      <a href="mailto:kishorkumarvanka1@gmail.com" class="mobile-cta">Hire Me</a>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════ HERO ══════════════════════════════ -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+      <div class="hero-grid-lines"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        Available for new opportunities
+      </div>
+      <h1 class="hero-name">Kishor Kumar<br /><span class="hero-name-accent">Vanka</span></h1>
+      <p class="hero-title">Software Engineer II &nbsp;·&nbsp; Java &nbsp;·&nbsp; Spring Boot &nbsp;·&nbsp; Microservices</p>
+      <p class="hero-sub">5+ years building production-grade FinTech &amp; Gaming systems. Currently scaling financial infrastructure at <strong>Lloyds Technology Centre</strong>.</p>
+      <div class="hero-actions">
+        <a href="mailto:kishorkumarvanka1@gmail.com" class="btn-primary">Get in Touch</a>
+        <a href="https://www.linkedin.com/in/kishorkumarvanka/" target="_blank" rel="noopener" class="btn-ghost">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          LinkedIn Profile
+        </a>
+        <a href="https://drive.google.com/file/d/1c4JhRqnkl5twVBWt-R6y8YbOkTm4QHv-/view?usp=drive_link" target="_blank" rel="noopener" class="btn-ghost">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+          View Resume
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ ABOUT ═════════════════════════════ -->
+  <section id="about" class="section section-white">
+    <div class="wrap">
+      <div class="section-label">Who I am</div>
+      <div class="about-grid">
+        <div class="about-left">
+          <h2 class="section-title">Turning Complex Systems<br />into Elegant Solutions</h2>
+          <p class="body-text">Software Engineer with <strong>5+ years of proven experience</strong> building production-grade systems using Java, Spring Boot, Microservices, REST APIs, AWS Cloud, Python, and OpenShift.</p>
+          <p class="body-text">Currently scaling FinTech infrastructure at <strong>Lloyds Technology Centre</strong>. Previously engineered high-throughput gaming systems at <strong>Entain</strong> handling 250M+ daily API calls, and built BFSI microservices at <strong>TCS</strong> saving $100k in infrastructure costs.</p>
+          <p class="body-text">Competitive programmer with a deep passion for Data Structures &amp; Algorithms and a strong belief that clean, modular code is the foundation of every great system.</p>
+          <div class="about-tags">
+            <span class="tag">☕ Java Enthusiast</span>
+            <span class="tag">🏗️ Microservices</span>
+            <span class="tag">⚡ Performance Optimizer</span>
+            <span class="tag">🔒 FinTech &amp; Banking</span>
+            <span class="tag">🎮 Gaming Domain</span>
+            <span class="tag">🧠 DSA &amp; Competitive Programming</span>
+          </div>
+        </div>
+        <div class="about-right">
+          <div class="info-card">
+            <div class="info-card-header">Quick Info</div>
+            <ul class="info-list">
+              <li>
+                <span class="info-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                </span>
+                <div>
+                  <span class="info-label">Location</span>
+                  <span class="info-value">Hyderabad, Telangana, India</span>
+                </div>
+              </li>
+              <li>
+                <span class="info-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                </span>
+                <div>
+                  <span class="info-label">Email</span>
+                  <a href="mailto:kishorkumarvanka1@gmail.com" class="info-link">kishorkumarvanka1@gmail.com</a>
+                </div>
+              </li>
+              <li>
+                <span class="info-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                </span>
+                <div>
+                  <span class="info-label">Phone</span>
+                  <a href="tel:+916309075985" class="info-link">+91 6309075985</a>
+                </div>
+              </li>
+              <li>
+                <span class="info-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                </span>
+                <div>
+                  <span class="info-label">LinkedIn</span>
+                  <a href="https://www.linkedin.com/in/kishorkumarvanka/" target="_blank" rel="noopener" class="info-link">kishorkumarvanka</a>
+                </div>
+              </li>
+              <li>
+                <span class="info-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20 6h-2.18c.07-.44.18-.88.18-1.36C18 2.1 15.9 0 13.36 0c-1.3 0-2.43.52-3.36 1.4C9.07.52 7.94 0 6.64 0 4.1 0 2 2.1 2 4.64c0 .48.11.92.18 1.36H0v14h20V6zM13.36 2c1.45 0 2.64 1.19 2.64 2.64 0 1.45-1.19 2.64-2.64 2.64H11V4.64C11 3.19 12.19 2 13.36 2zm-6.72 0C7.81 2 9 3.19 9 4.64V7.28H6.64C5.19 7.28 4 6.09 4 4.64 4 3.19 5.19 2 6.64 2zM2 8h8v10H2V8zm10 10V8h8v10h-8z"/></svg>
+                </span>
+                <div>
+                  <span class="info-label">Status</span>
+                  <span class="info-value open">Open to opportunities</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ EXPERIENCE ════════════════════════ -->
+  <section id="experience" class="section section-gray">
+    <div class="wrap">
+      <div class="section-label">Career</div>
+      <h2 class="section-title">Work Experience</h2>
+      <p class="section-sub">5+ years across FinTech, Gaming, and BFSI domains.</p>
+
+      <div class="timeline">
+
+        <!-- Lloyds -->
+        <div class="timeline-item">
+          <div class="tl-marker">
+            <div class="tl-dot active"></div>
+            <div class="tl-line"></div>
+          </div>
+          <div class="tl-body">
+            <div class="tl-company-row">
+              <div class="company-badge badge-blue">LTC</div>
+              <div>
+                <h3 class="tl-company">Lloyds Technology Centre India</h3>
+                <p class="tl-duration">Jun 2025 – Present &nbsp;·&nbsp; 1 yr 1 mo &nbsp;·&nbsp; Hyderabad, India</p>
+              </div>
+            </div>
+            <div class="tl-roles">
+              <div class="tl-role">
+                <div class="tl-role-header">
+                  <span class="tl-role-title">Software Engineer II</span>
+                  <span class="tl-role-date">Dec 2025 – Present</span>
+                </div>
+              </div>
+              <div class="tl-role-divider" aria-hidden="true"></div>
+              <div class="tl-role">
+                <div class="tl-role-header">
+                  <span class="tl-role-title">Software Engineer</span>
+                  <span class="tl-role-date">Jun 2025 – Dec 2025</span>
+                </div>
+                <ul class="tl-bullets">
+                  <li>Designed REST APIs to capture and manage <strong>correspondence addresses</strong> linked to customer accounts for the MBNA brand.</li>
+                  <li>Built functionality to fetch and display <strong>best interest rates</strong> in the FTDM journey, helping customers make informed decisions when maturing savings accounts.</li>
+                  <li>Implemented <strong>OAuth 2.0 authentication</strong> for interest-rate APIs, ensuring secure, compliant access to financial data.</li>
+                  <li>Delivered end-to-end observability with <strong>Splunk dashboards and alerts</strong>, enabling real-time monitoring and faster troubleshooting of customer correspondence APIs.</li>
+                </ul>
+                <div class="tl-tags">
+                  <span class="tl-tag">Java</span><span class="tl-tag">Spring Boot</span><span class="tl-tag">OAuth 2.0</span><span class="tl-tag">REST APIs</span><span class="tl-tag">Splunk</span><span class="tl-tag">Microservices</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Entain -->
+        <div class="timeline-item">
+          <div class="tl-marker">
+            <div class="tl-dot"></div>
+            <div class="tl-line"></div>
+          </div>
+          <div class="tl-body">
+            <div class="tl-company-row">
+              <div class="company-badge badge-green">EN</div>
+              <div>
+                <h3 class="tl-company">Entain India</h3>
+                <p class="tl-duration">Jul 2024 – May 2025 &nbsp;·&nbsp; 11 mos &nbsp;·&nbsp; Hyderabad, India</p>
+              </div>
+            </div>
+            <div class="tl-roles">
+              <div class="tl-role">
+                <div class="tl-role-header">
+                  <span class="tl-role-title">Software Engineer</span>
+                  <span class="tl-role-date">Jul 2024 – May 2025</span>
+                </div>
+                <ul class="tl-bullets">
+                  <li>Implemented <strong>Redis caching</strong> for the players compliance-check endpoint, handling over <strong>250 million daily reads</strong>.</li>
+                  <li>Optimised database routing logic in Gaming API — <strong>reduced execution time by 80%</strong> and <strong>cut production issues by 98%</strong> via intelligent parent-child call locking.</li>
+                  <li>Documented all Rewards APIs using <strong>Swagger and OpenAPI</strong>, distributing comprehensive documentation to cross-functional teams.</li>
+                  <li>Built validation mechanisms for bonus and token creation, eliminating input errors and ensuring accurate combinations.</li>
+                </ul>
+                <div class="tl-tags">
+                  <span class="tl-tag">Redis</span><span class="tl-tag">Java</span><span class="tl-tag">Spring Boot</span><span class="tl-tag">Swagger</span><span class="tl-tag">OpenAPI</span><span class="tl-tag">Microservices</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TCS -->
+        <div class="timeline-item">
+          <div class="tl-marker">
+            <div class="tl-dot"></div>
+          </div>
+          <div class="tl-body">
+            <div class="tl-company-row">
+              <div class="company-badge badge-teal">TCS</div>
+              <div>
+                <h3 class="tl-company">Tata Consultancy Services</h3>
+                <p class="tl-duration">Jul 2021 – Jul 2024 &nbsp;·&nbsp; 3 yrs 1 mo &nbsp;·&nbsp; Hyderabad, India</p>
+              </div>
+            </div>
+            <div class="tl-roles">
+              <div class="tl-role">
+                <div class="tl-role-header">
+                  <span class="tl-role-title">Software Engineer</span>
+                  <span class="tl-role-date">Dec 2021 – Jul 2024</span>
+                </div>
+                <ul class="tl-bullets">
+                  <li>Built and deployed Microservices using REST APIs for BFSI client and end-user web applications.</li>
+                  <li>Migrated Mule Proxy APIs to lightweight <strong>Flex Gateway APIs</strong> — saved <strong>$100k in infrastructure costs</strong> and improved performance by <strong>52%</strong>.</li>
+                  <li>Managed and resolved <strong>FX Trade Manager</strong> production issues, ensuring minimal downtime and system stability.</li>
+                  <li>Deployed APIs to <strong>RedHat OpenShift on AWS Cloud (ROSA)</strong> via CI/CD pipelines.</li>
+                  <li>Developed <strong>AWS Lambda (Python)</strong> to migrate data from Couchbase to DB2, reducing response time by <strong>65%</strong>.</li>
+                  <li>Maintained <strong>90%+ code coverage</strong> using JUnit and Mockito across all services.</li>
+                </ul>
+                <div class="tl-tags">
+                  <span class="tl-tag">Spring Boot</span><span class="tl-tag">Microservices</span><span class="tl-tag">AWS Lambda</span><span class="tl-tag">Python</span><span class="tl-tag">OpenShift</span><span class="tl-tag">JUnit</span><span class="tl-tag">CI/CD</span>
+                </div>
+              </div>
+              <div class="tl-role-divider" aria-hidden="true"></div>
+              <div class="tl-role">
+                <div class="tl-role-header">
+                  <span class="tl-role-title">Assistant Software Engineer</span>
+                  <span class="tl-role-date">Jul 2021 – Dec 2021</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ SKILLS ════════════════════════════ -->
+  <section id="skills" class="section section-white">
+    <div class="wrap">
+      <div class="section-label">Expertise</div>
+      <h2 class="section-title">Skills &amp; Technologies</h2>
+      <p class="section-sub">Core stack I use to build scalable, production-ready systems.</p>
+
+      <div class="skills-grid">
+        <div class="skill-group">
+          <div class="skill-group-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M9.37 5.51C9.19 6.15 9.1 6.82 9.1 7.5c0 4.08 3.32 7.4 7.4 7.4.68 0 1.35-.09 1.99-.27C17.45 17.19 14.93 19 12 19c-3.86 0-7-3.14-7-7 0-2.93 1.81-5.45 4.37-6.49zM12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9c0-.46-.04-.92-.1-1.36-.98 1.37-2.58 2.26-4.4 2.26-2.98 0-5.4-2.42-5.4-5.4 0-1.81.89-3.42 2.26-4.4-.44-.06-.9-.1-1.36-.1z"/></svg>
+          </div>
+          <h3 class="skill-group-name">Core Languages</h3>
+          <div class="skill-pills">
+            <span class="spill spill-primary">Java</span>
+            <span class="spill spill-primary">Python</span>
+            <span class="spill">SQL</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l7.59-7.59L21 8l-9 9z"/></svg>
+          </div>
+          <h3 class="skill-group-name">Frameworks</h3>
+          <div class="skill-pills">
+            <span class="spill spill-primary">Spring Boot</span>
+            <span class="spill spill-primary">Microservices</span>
+            <span class="spill">REST APIs</span>
+            <span class="spill">OAuth 2.0</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"/></svg>
+          </div>
+          <h3 class="skill-group-name">Cloud &amp; DevOps</h3>
+          <div class="skill-pills">
+            <span class="spill spill-primary">AWS Cloud</span>
+            <span class="spill">AWS Lambda</span>
+            <span class="spill">OpenShift</span>
+            <span class="spill">CI/CD</span>
+            <span class="spill">Docker</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20 13H4c-.55 0-1 .45-1 1v6c0 .55.45 1 1 1h16c.55 0 1-.45 1-1v-6c0-.55-.45-1-1-1zm-2 5h-2v-3h2v3zM20 3H4c-.55 0-1 .45-1 1v6c0 .55.45 1 1 1h16c.55 0 1-.45 1-1V4c0-.55-.45-1-1-1zm-2 5h-2V5h2v3z"/></svg>
+          </div>
+          <h3 class="skill-group-name">Data &amp; Caching</h3>
+          <div class="skill-pills">
+            <span class="spill spill-primary">Redis</span>
+            <span class="spill">Couchbase</span>
+            <span class="spill">DB2</span>
+            <span class="spill">SQL</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+          </div>
+          <h3 class="skill-group-name">Observability &amp; Docs</h3>
+          <div class="skill-pills">
+            <span class="spill spill-primary">Splunk</span>
+            <span class="spill">Swagger</span>
+            <span class="spill">OpenAPI</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+          </div>
+          <h3 class="skill-group-name">Quality &amp; Practices</h3>
+          <div class="skill-pills">
+            <span class="spill spill-primary">JUnit &amp; Mockito</span>
+            <span class="spill">Agile / Scrum</span>
+            <span class="spill">Git</span>
+            <span class="spill">DSA</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Proficiency bars -->
+      <div class="prof-section">
+        <h3 class="prof-title">Proficiency</h3>
+        <div class="prof-bars">
+          <div class="prof-bar-row">
+            <span class="prof-name">Java</span>
+            <div class="prof-track"><div class="prof-fill" style="width:95%"><span class="prof-label">Expert</span></div></div>
+          </div>
+          <div class="prof-bar-row">
+            <span class="prof-name">Spring Boot</span>
+            <div class="prof-track"><div class="prof-fill" style="width:92%"><span class="prof-label">Expert</span></div></div>
+          </div>
+          <div class="prof-bar-row">
+            <span class="prof-name">Microservices</span>
+            <div class="prof-track"><div class="prof-fill" style="width:90%"><span class="prof-label">Expert</span></div></div>
+          </div>
+          <div class="prof-bar-row">
+            <span class="prof-name">AWS Cloud</span>
+            <div class="prof-track"><div class="prof-fill" style="width:80%"><span class="prof-label">Advanced</span></div></div>
+          </div>
+          <div class="prof-bar-row">
+            <span class="prof-name">Python</span>
+            <div class="prof-track"><div class="prof-fill" style="width:75%"><span class="prof-label">Advanced</span></div></div>
+          </div>
+          <div class="prof-bar-row">
+            <span class="prof-name">Redis</span>
+            <div class="prof-track"><div class="prof-fill" style="width:78%"><span class="prof-label">Advanced</span></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ EDUCATION ═════════════════════════ -->
+  <section id="education" class="section section-gray">
+    <div class="wrap">
+      <div class="section-label">Background</div>
+      <h2 class="section-title">Education</h2>
+
+      <div class="edu-grid">
+        <div class="edu-card">
+          <div class="edu-card-accent"></div>
+          <div class="edu-card-body">
+            <div class="edu-badge badge-purple">MV</div>
+            <div>
+              <h3 class="edu-school">MVGR College of Engineering</h3>
+              <p class="edu-degree">Bachelor of Technology &nbsp;·&nbsp; Computer Science &amp; Engineering</p>
+              <p class="edu-year">2017 – 2021</p>
+            </div>
+          </div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-card-accent"></div>
+          <div class="edu-card-body">
+            <div class="edu-badge badge-orange">SC</div>
+            <div>
+              <h3 class="edu-school">Sri Chaitanya Jr College</h3>
+              <p class="edu-degree">Intermediate &nbsp;·&nbsp; Mathematics, Physics &amp; Chemistry</p>
+              <p class="edu-year">2015 – 2017</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ CERTIFICATIONS ════════════════════ -->
+  <section id="certifications" class="section section-white">
+    <div class="wrap">
+      <div class="section-label">Credentials</div>
+      <h2 class="section-title">Certifications</h2>
+
+      <div class="cert-grid">
+        <div class="cert-card">
+          <div class="cert-card-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+          </div>
+          <h3 class="cert-name">Programming in Java</h3>
+          <p class="cert-issuer">NPTEL</p>
+        </div>
+        <div class="cert-card">
+          <div class="cert-card-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3L1 9l4 2.18V17h2v-4.5l1 .55V17c0 2.21 1.79 4 4 4s4-1.79 4-4v-4.82l2-.55V11h2V9L12 3zm0 14c-1.1 0-2-.9-2-2v-3.5l2 1.1 2-1.1V15c0 1.1-.9 2-2 2z"/></svg>
+          </div>
+          <h3 class="cert-name">TCS ION Career Edge</h3>
+          <p class="cert-issuer">Tata Consultancy Services</p>
+        </div>
+        <div class="cert-card">
+          <div class="cert-card-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M1 9l2 2c4.97-4.97 13.03-4.97 18 0l2-2C16.93 2.93 7.08 2.93 1 9zm8 8l3 3 3-3c-1.65-1.66-4.34-1.66-6 0zm-4-4l2 2c2.76-2.76 7.24-2.76 10 0l2-2C15.14 9.14 8.87 9.14 5 13z"/></svg>
+          </div>
+          <h3 class="cert-name">CCNAv7: Intro to Networks</h3>
+          <p class="cert-issuer">Cisco</p>
+        </div>
+        <div class="cert-card">
+          <div class="cert-card-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/></svg>
+          </div>
+          <h3 class="cert-name">Foundations of Data Science</h3>
+          <p class="cert-issuer">Google / Coursera</p>
+        </div>
+        <div class="cert-card">
+          <div class="cert-card-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg>
+          </div>
+          <h3 class="cert-name">Speaking Effectively</h3>
+          <p class="cert-issuer">Communication Training</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ CONTACT ═══════════════════════════ -->
+  <section class="section contact-section">
+    <div class="wrap contact-wrap">
+      <h2 class="contact-title">Let's work together</h2>
+      <p class="contact-sub">Open to full-time roles, contract work, and interesting conversations about engineering challenges.</p>
+      <div class="contact-actions">
+        <a href="mailto:kishorkumarvanka1@gmail.com" class="btn-primary btn-lg">Send an Email</a>
+        <a href="https://www.linkedin.com/in/kishorkumarvanka/" target="_blank" rel="noopener" class="btn-ghost btn-lg">View LinkedIn</a>
+      </div>
+      <div class="contact-chips">
+        <a href="tel:+916309075985" class="chip">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          +91 6309075985
+        </a>
+        <a href="mailto:kishorkumarvanka1@gmail.com" class="chip">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          kishorkumarvanka1@gmail.com
+        </a>
+        <span class="chip chip-plain">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          Hyderabad, India
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ FOOTER ════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">KV<span class="logo-dot">.</span></span>
+      <span class="footer-copy">&copy; 2026 Kishor Kumar Vanka. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="mailto:kishorkumarvanka1@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/kishorkumarvanka/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
